@@ -2,10 +2,10 @@
            AI USAGE DECLARATION
 ============================================================
 
-Name: Sougata Chowdhury
-Student ID: 22201074
+Name: Toha Nahin
+Student ID: 22299059
 Assignment: 1 [VangtiChai-App]
-Date: 22/2/26
+Date: 27/6/26
 
 ------------------------------------------------------------
 1. AI TOOLS USED (check all that apply)
@@ -14,7 +14,7 @@ Date: 22/2/26
 [ ] ChatGPT
 [.] GitHub Copilot
 [ ] Google Gemini
-[] Claude
+[.] Claude
 [ ] Cursor
 [ ] Other: ________________
 
